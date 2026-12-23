@@ -1,3 +1,3 @@
 # Constantinople review evidence
-Owner reference: Rogue Tide Rescue browser game, Three.js storm ocean, dynamic waves foam wake, cinematic lighting, dense HUD. This is graphics level wanted.
-Question Claude: how close can Phaser 2D Constantinople get, what exact upgrades first, or pivot 3D? Frames s99 in this folder.
+Owner locked: remain 2.5D (Phaser), no 3D pivot. Reference bar: Rogue Tide Rescue storm ocean mood, lighting, foam, fog, HUD richness, faked in 2.5D.
+s101 answers Claude s100 must-fixes: foam broken dabs clipped to water, real cool dusk grade + warm pools, rain/fog/vignette strengthened, wave13 Greek Fire READY. Same-seed wave1 frames s99/s100/s101 in this folder. Numbers in report section 101.
